@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Competitive Excavation | Southern Utah Sitework</title>
+    <meta name="description" content="A redesigned, premium contractor website for Competitive Excavation in Southern Utah." />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Competitive Excavation home">
+        <span class="brand-mark">CE</span>
+        <span>
+          <strong>Competitive</strong>
+          <small>Excavation</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#coverage">Coverage</a>
+        <a href="#careers">Careers</a>
+      </nav>
+      <a class="header-cta" href="tel:+14356914356"><i data-lucide="phone"></i><span>(435) 691-4356</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" role="img" aria-label="Excavator grading red rock construction site"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> Licensed in Utah and Arizona</p>
+          <h1>Move dirt with the crew Southern Utah builders call first.</h1>
+          <p class="hero-copy">Commercial sitework, utilities, roadways, rock walls, and residential excavation delivered by operators with 40+ years of combined field experience.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#estimate"><i data-lucide="clipboard-check"></i> Request an estimate</a>
+            <a class="btn ghost" href="#projects"><i data-lucide="hard-hat"></i> See project proof</a>
+          </div>
+        </div>
+        <aside class="command-card" aria-label="Project readiness summary">
+          <div>
+            <span>Dispatch ready</span>
+            <strong>St. George based</strong>
+          </div>
+          <dl>
+            <div><dt>Experience</dt><dd>40+ yrs</dd></div>
+            <div><dt>Projects</dt><dd>35+</dd></div>
+            <div><dt>Coverage</dt><dd>UT / AZ</dd></div>
+          </dl>
+          <a href="mailto:jared@competitiveexcavation.com">jared@competitiveexcavation.com</a>
+        </aside>
+      </section>
+
+      <section class="ticker" aria-label="Company strengths">
+        <span>Commercial pads</span>
+        <span>Wet & dry utilities</span>
+        <span>Roadway base prep</span>
+        <span>Engineered rock walls</span>
+        <span>Subdivision phases</span>
+      </section>
+
+      <section class="section intro">
+        <div>
+          <p class="eyebrow"><span></span> Built for schedule pressure</p>
+          <h2>Heavy civil capability with owner-level accountability.</h2>
+        </div>
+        <p>Competitive Excavation supports general contractors, developers, municipalities, and homeowners with the kind of sitework that has to be right before anyone else can do their job.</p>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-head">
+          <p class="eyebrow"><span></span> Services</p>
+          <h2>One crew for the work beneath everything.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service featured">
+            <i data-lucide="mountain"></i>
+            <span>01</span>
+            <h3>Earth Moving</h3>
+            <p>Mass grading, cut and fill, pads, fine grade, hauling, and site preparation for commercial builds and residential developments.</p>
+          </article>
+          <article class="service">
+            <i data-lucide="waves"></i>
+            <span>02</span>
+            <h3>Utilities</h3>
+            <p>Water, sewer, storm drain, dry utility trenching, tie-ins, and service corridors built cleanly for the next trade.</p>
+          </article>
+          <article class="service">
+            <i data-lucide="route"></i>
+            <span>03</span>
+            <h3>Roadways</h3>
+            <p>Subgrade preparation, base course, access roads, road cuts, and phase work for subdivisions and commercial sites.</p>
+          </article>
+          <article class="service">
+            <i data-lucide="blocks"></i>
+            <span>04</span>
+            <h3>Rock Walls</h3>
+            <p>Boulder walls, MSE retaining systems, slope control, and decorative rock work that belongs in the desert landscape.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="proof section">
+        <div class="photo-panel"></div>
+        <div class="proof-copy">
+          <p class="eyebrow"><span></span> Why builders trust us</p>
+          <h2>Prepared sites. Fewer surprises. Cleaner handoffs.</h2>
+          <div class="proof-list">
+            <div><i data-lucide="badge-check"></i><p><strong>Licensed and insured</strong><br />Utah and Arizona coverage for commercial and residential scopes.</p></div>
+            <div><i data-lucide="timer-reset"></i><p><strong>Schedule-aware crews</strong><br />We understand inspection windows, utility conflicts, and downstream trade pressure.</p></div>
+            <div><i data-lucide="ruler"></i><p><strong>Field-first planning</strong><br />Clear grading logic, practical sequencing, and steady jobsite communication.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="section-head">
+          <p class="eyebrow"><span></span> Selected Projects</p>
+          <h2>Proof across Southern Utah.</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Project category filters">
+          <button class="active" type="button" data-filter="all">All</button>
+          <button type="button" data-filter="commercial">Commercial</button>
+          <button type="button" data-filter="residential">Residential</button>
+          <button type="button" data-filter="institutional">Institutional</button>
+        </div>
+        <div class="project-grid">
+          <article class="project" data-category="commercial"><span>Commercial</span><h3>Tech Ridge</h3><p>Site work / St. George</p></article>
+          <article class="project" data-category="institutional"><span>Institutional</span><h3>Zion Visitor Center</h3><p>Public site preparation</p></article>
+          <article class="project" data-category="commercial"><span>Commercial</span><h3>Dutch Brothers Coffee</h3><p>Pad, utilities, and access</p></article>
+          <article class="project" data-category="residential"><span>Residential</span><h3>Black Ridge Cove</h3><p>Subdivision phase work</p></article>
+          <article class="project" data-category="commercial"><span>Commercial</span><h3>Terrible Herbst</h3><p>Roadway and site package</p></article>
+          <article class="project" data-category="residential"><span>Residential</span><h3>Sunriver Villas</h3><p>Residential infrastructure</p></article>
+        </div>
+      </section>
+
+      <section class="process section" id="process">
+        <div class="section-head">
+          <p class="eyebrow"><span></span> Process</p>
+          <h2>From first walk to final grade.</h2>
+        </div>
+        <ol class="steps">
+          <li><span>01</span><strong>Scope walk</strong><p>We review drawings, elevations, access, haul routes, existing utilities, and constraints.</p></li>
+          <li><span>02</span><strong>Field plan</strong><p>Crews sequence equipment, materials, inspections, and handoffs before machines roll.</p></li>
+          <li><span>03</span><strong>Production</strong><p>Operators execute with daily communication and a clean eye toward downstream trades.</p></li>
+          <li><span>04</span><strong>Closeout</strong><p>Final grade, corrections, and site readiness are wrapped with clarity.</p></li>
+        </ol>
+      </section>
+
+      <section class="coverage" id="coverage">
+        <div class="coverage-copy">
+          <p class="eyebrow"><span></span> Coverage</p>
+          <h2>Headquartered in St. George. Built for the red-rock region.</h2>
+          <p>Serving Washington County and the broader Southern Utah / Northern Arizona construction market.</p>
+        </div>
+        <div class="coverage-map">
+          <span class="pin stg">St. George</span>
+          <span class="pin zion">Zion</span>
+          <span class="pin az">Arizona</span>
+        </div>
+      </section>
+
+      <section class="split section">
+        <div class="careers" id="careers">
+          <p class="eyebrow"><span></span> Careers</p>
+          <h2>Operators, drivers, and crew leads who take pride in clean work.</h2>
+          <p>Competitive teams are built in the field. If you can show up, communicate, and run work with care, start the conversation.</p>
+          <a class="btn ghost dark" href="mailto:jared@competitiveexcavation.com?subject=Competitive%20Excavation%20Application"><i data-lucide="send"></i> Apply by email</a>
+        </div>
+        <form class="estimate" id="estimate">
+          <p class="eyebrow"><span></span> Start a Project</p>
+          <h2>Tell us what needs moved.</h2>
+          <label>Project type<select><option>Commercial sitework</option><option>Residential excavation</option><option>Utilities</option><option>Roadways</option><option>Rock walls</option></select></label>
+          <label>Location<input type="text" placeholder="St. George, UT" /></label>
+          <label>Timeline<input type="text" placeholder="When do machines need to roll?" /></label>
+          <label>Contact<input type="email" placeholder="name@company.com" /></label>
+          <button class="btn primary" type="submit"><i data-lucide="arrow-up-right"></i> Request estimate</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div><strong>Competitive Excavation</strong><span>Southern Utah excavation, utilities, roadways, and rock walls.</span></div>
+      <a href="tel:+14356914356">(435) 691-4356</a>
+      <a href="mailto:jared@competitiveexcavation.com">jared@competitiveexcavation.com</a>
+    </footer>
+  </body>
+</html>
